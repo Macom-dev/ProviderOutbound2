@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+
+# Prioritize important pages
+Allow: /index.html
+Allow: /blog.html
+Allow: /artikel1.html
+Allow: /artikel2.html
+Allow: /artikel3.html
+Allow: /artikel4.html
+Allow: /artikel5.html
+
+# Sitemap location
+Sitemap: https://www.gemilangkatunoutbound.com/sitemap.xml
